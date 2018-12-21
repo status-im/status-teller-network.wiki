@@ -21,6 +21,12 @@ Example use-cases
 - Stakeholder B, a father in Argentina, is concerned with the volatility of the Argentine Peso, and finds a nearby Seller to purchase some Gold-backed tokens (DGX) to provide greater security for his family.
 - Stakeholder C, a migrant worker in Thailand, is fed up with the high cost of remittance to send money back to her family in Myanmar, and both herself and her partner use the Status Teller Network.
 
+### Ideas:
+
+**[bgits]:**
+Random idea, I think it would be possible down the line if they are locking up funds in escrow, from a user perspective it may not be that different from locking up in a plasma contract which can allow more frequent transacting with lower costs. An interesting expansion on that is with offchain transactions you might be able to setup atomic swaps cross chain, so BTC/SNT direct trade possibly using lightening for the BTC side.
+
+
 
 ## Interactions with other SNT use cases, and Status Features
 
@@ -38,5 +44,6 @@ system based on TrustDavis. Stakeholders can deposit SNT against usernames at a 
 Probably we should allow communication between a buyer and the seller so they could perform agreements on how will the payment be done. Research needs to be done to determine how will TtT affect this communication, since if a seller sets a fee, most likely he wont be able to talk with potential buyers (It's highly likely that buyers do not have SNT to pay for the tribute).
 
 This could be potentially mitigated by introducing Identities in Status, where a seller could create an identity exclusive for selling and this one wouldn't have TtT fees associated.
+
 
 
