@@ -45,5 +45,8 @@ Probably we should allow communication between a buyer and the seller so they co
 
 This could be potentially mitigated by introducing Identities in Status, where a seller could create an identity exclusive for selling and this one wouldn't have TtT fees associated.
 
+#### Ideas
 
+[@jrainville]: Not sure if it would be possible, but for people that don't have SNT or ETH, there could be a credit system where you use crypto that you don't possess. Everyone would have a credit limit and as soon as you buy crypto, it gets consumed by the system to pay back the dept (interest rate or no is to be decided). The credit limit could be increased maybe by paying an SNT tribute or just like normal credit systems, it increases the more you pay your "bill", meaning that if you keep using the credit system, but are good at paying it, the system will increase your limit.
+Another option could be that the seller that's discussing could pay the price for the buyer and when the purchase is made, the crypto burned by the seller would be reimbursed by what the buyer buys (eg: he burned 25 SNT while discussing, the buyer buys 200 SNT, the buyer only gets 175). Again, we could have an interest rate if we want. Also, the number of messages sent to the buyer should be limited to prevent spam.
 
