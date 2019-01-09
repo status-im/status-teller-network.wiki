@@ -34,7 +34,7 @@ Teller Network Specifications
     1.1. If seller wishes to meet the buyer in a location, no escrow is created, and once the buyer and seller meet, seller sends tokens and receives the FIAT in exchange (END OF USECASE)
 3. If the seller wants to use Status for selling crypto, they proceed to create an escrow for their tokens, and exchange_rate
 4. Buyer sends the FIAT to the seller (bank/wire transfer, deposit, etc.) and marks transaction as paid if he has ETH for paying the gas.
-    4.1 If buyer does not have ETH, there's a function that receives a signature and can be used by a relayer or any third party to mark the transaction as paid on behalf of the buyer.
+    4.1 If buyer does not have ETH, there's a function that receives a signature and can be used by a relayer or any third party to mark the transaction as paid on behalf of the buyer. This can be the same seller, and  the gas cost is deducted from the crypto the buyer would receive
 5. Seller is notified of the payment. Proceeds to release the funds from the escrow
 6. Buyer proceeds to rate the transaction
 
