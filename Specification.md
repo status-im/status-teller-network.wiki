@@ -13,6 +13,7 @@ Teller Network Specifications
 - Where is the information of the seller stored?
 - Indicate via FAQ (similar to voting dapp) how can a seller acquire SNT
 - Once a license is bought, Sellers will appear permanently in the map. Possible solution:
+    - License is automatically released once a time has passed (similar to ENS?)
     - Buying a license grants you access to sell crypto. But they need an additional stake that determines the max amount a seller can sell.
     - Part of stake is used as bond when there's an arbitration case opened
     - Harbinger tax. Acquiring a license incurs in a periodic tax depending on the amount of crypto the seller is willing to sell.
